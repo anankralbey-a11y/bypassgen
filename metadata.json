@@ -1,0 +1,5 @@
+{
+  "name": "LibBuster AI - Binary Analysis Tool",
+  "description": "A specialized tool for analyzing libanogs.so and libue4.so files using AI to detect patterns and generate optimization patches.",
+  "requestFramePermissions": []
+}
